@@ -12,6 +12,7 @@ Usage:
 """
 import argparse
 
+from src.business_analytics.charts import save_all_charts
 from src.business_analytics.pipeline import run_pipeline
 
 
@@ -28,6 +29,7 @@ def main():
 
     # Run every stage: import, clean, budget variance, delivery delays, action list.
     results = run_pipeline(args.input_dir, args.output_dir, as_of=args.as_of)
+    save_all_charts(results, args.output_dir, as_of=args.as_of)   # also save the three charts as PNG images
 
     # Print a short management summary so the user sees the headline numbers right away.
     kpis = results["delivery_kpis"]
