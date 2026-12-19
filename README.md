@@ -10,7 +10,7 @@
 
 A reusable, end-to-end portfolio project that transforms realistic **synthetic IT and operations project data** into decisions about budget control and project delivery. Designed for a PMO analyst, business analyst, data analyst, or IT project coordinator.
 
-> **Data disclosure:** All included Excel workbooks are simulated for demonstration; no real employer records or proven cost savings are represented. Reports are reproducible with a fixed reference date (`2026-01-31`).
+> **Data disclosure:** All included Excel workbooks are simulated for demonstration; no real employer records are represented. Reports are reproducible with a fixed reference date (`2026-01-31`).
 
 ## Key findings (reporting date 31 January 2026)
 
