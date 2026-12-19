@@ -3,6 +3,8 @@
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MayerAnnamaria/python-business-analytics-project/blob/main/notebooks/00_colab_setup.ipynb)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 ![pandas 2.x](https://img.shields.io/badge/pandas-2.x-150458)
+[![tests](https://github.com/MayerAnnamaria/python-business-analytics-project/actions/workflows/tests.yml/badge.svg)](https://github.com/MayerAnnamaria/python-business-analytics-project/actions/workflows/tests.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 
 **Python · Google Colab · pandas · Excel · Data Cleaning · PMO / Business Analytics**
 
@@ -28,6 +30,27 @@ A reusable, end-to-end portfolio project that transforms realistic **synthetic I
 
 > These figures describe synthetic data and identify where to investigate;
 > they do not establish the causes of any variance.
+
+## Steering committee summary
+
+| Dimension | Status | Evidence |
+|---|---|---|
+| Budget | Amber | Portfolio +2.2% over approved budget; 15 of 24 projects over budget |
+| Schedule | Red | 47% of completed projects on time; all 9 open projects past their planned end date |
+| Cost control | Amber | Labour and Software account for 79% of the total overspend |
+
+*Status thresholds (assumed for this analysis): Budget: Green within ±2%, Amber 2–5%, Red above 5%.
+Schedule: Green 80% or more on time, Amber 60–79%, Red below 60%.*
+
+**Decisions requested**
+1. **Recovery review** for the three longest-overdue open projects (PRJ-016, PRJ-017, PRJ-018;
+   215 to 275 days late): approve a revised plan or a closure decision for each.
+2. **Change-control check** on Labour and Software spend before further commitments are approved.
+3. **Pilot** weekly cost and milestone reviews for a subset of projects, measured against a
+   comparable pre-pilot period (see [Business case](docs/business_case.md)).
+
+**KPIs for the next review:** portfolio budget variance %, on-time delivery %, number of open
+overdue projects, and progress on the 12 high-priority actions in the action register.
 
 ## Business questions
 
@@ -157,4 +180,12 @@ Keep the same file names and required column names, or adjust `src/business_anal
 | openpyxl | >=3.1,<4.0 | Importing and exporting Excel files |
 | pytest | >=7,<10 | Automated testing and data validation |
 
+## About the author
 
+**Annamária Mayer**, IT Project Manager | Data Analyst | Python, SQL, AI Prompt Engineering
+
+This project is part of a portfolio demonstrating data analysis, project management
+and AI prompt engineering. It reflects how I approach analytical work: reproducible
+methods, transparent assumptions and recommendations that management can act on.
+
+[LinkedIn](https://www.linkedin.com/in/mayer-annamaria/) · [GitHub](https://github.com/MayerAnnamaria)

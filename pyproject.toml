@@ -1,0 +1,8 @@
+# Code style rules, checked automatically by ruff (a Python linter and formatter).
+[tool.ruff]
+line-length = 100                 # maximum line width, for readability
+extend-exclude = ["notebooks", "*.md"]   # notebooks and documents are reviewed separately
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]          # E: style errors, F: likely bugs (e.g. unused imports), I: import order
+ignore = ["E501"]                 # very long text lines are wrapped by the formatter instead
