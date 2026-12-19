@@ -1,5 +1,7 @@
 # Project Budget & Delivery Performance Analytics
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MayerAnnamaria/python-business-analytics-project/blob/main/notebooks/00_colab_setup.ipynb)
+
 **Python · Google Colab · pandas · Excel · Data Cleaning · PMO / Business Analytics**
 
 A reusable, end-to-end portfolio project that transforms realistic **synthetic IT and operations project data** into decisions about budget control and project delivery. Designed for a PMO analyst, business analyst, data analyst, or IT project coordinator.
@@ -19,17 +21,16 @@ A reusable, end-to-end portfolio project that transforms realistic **synthetic I
 ## Repository structure
 
 ```text
-project-budget-performance-analytics/
+python-business-analytics-project/
 ├── README.md
 ├── requirements.txt
 ├── run_analysis.py
-├── data/
-│   ├── sample/                    # 4 shareable synthetic Excel files
-│   │   ├── projects.xlsx
-│   │   ├── budget_plan.xlsx
-│   │   ├── actual_costs.xlsx
-│   │   └── milestones.xlsx
-│   └── processed/                 # Generated, gitignored
+├── .gitignore
+├── data/                          # 4 synthetic Excel source files
+│   ├── projects.xlsx
+│   ├── budget_plan.xlsx
+│   ├── actual_costs.xlsx
+│   └── milestones.xlsx
 ├── notebooks/
 │   ├── 00_colab_setup.ipynb
 │   ├── 01_import_merge_excel.ipynb
@@ -47,18 +48,19 @@ project-budget-performance-analytics/
 ├── tests/test_analytics.py
 ├── docs/data_dictionary.md
 ├── docs/business_case.md
-└── outputs/                     # Generated reports, gitignored
+└── outputs/                       # Generated CSV reports and management brief (PDF)
 ```
 
-## Quick start in Google Colab
+## Run it in Google Colab (recommended, nothing to install)
 
-1. Upload this entire project to a GitHub repository, for example `project-budget-performance-analytics`.
-2. Open **[Google Colab](https://colab.research.google.com/)**, choose **File** / **Open Notebook** / **GitHub**, paste the repository URL, then open `notebooks/00_colab_setup.ipynb`.
-3. Run the setup notebook's cells. The first cell clones your repo into `/content` and installs dependencies. To work with your own Excel workbooks, you may mount Google Drive and set `INPUT_DIR` to the folder containing the **four required filenames**.
-4. Open notebooks `01` through `05` in order. Each has a standalone initialization cell, so individual notebooks can run in fresh Colab sessions after setup.
-5. Review CSV reports saved in `outputs/` and update the notebook's source path when switching to your own files.
+1. Click **Open in Colab** above and run all cells in `00_colab_setup`.
+   It copies this repository into Colab and installs the libraries.
+2. Open notebooks `01` to `05` in order (File / Open notebook / GitHub,
+   then paste this repository's URL). Each notebook can also run on its own.
+3. Results are saved as CSV reports in the `outputs/` folder.
 
-**Alternative (without GitHub):** Upload the unzipped project folder to Colab `/content` and update `PROJECT_DIR` accordingly in the setup cell.
+**Using your own Excel files:** mount Google Drive in the setup notebook and point
+`INPUT_DIR` to a folder with the four files listed in the [Data Dictionary](docs/data_dictionary.md).
 
 ### Example code for connecting Google Drive
 
@@ -68,13 +70,13 @@ drive.mount('/content/drive')
 INPUT_DIR = '/content/drive/MyDrive/python-business-analytics-project/input'
 ```
 
-The input folder must contain `projects.xlsx`, `budget_plan.xlsx`, `actual_costs.xlsx`, and `milestones.xlsx` with the fields listed in [Data Dictionary](docs/data_dictionary.md). For your first run, use the included `data/sample/` files.
+The input folder must contain `projects.xlsx`, `budget_plan.xlsx`, `actual_costs.xlsx`, and `milestones.xlsx` with the fields listed in [Data Dictionary](docs/data_dictionary.md). For your first run, use the included `data/` files.
 
-## Running locally
+## Run locally (optional, for developers)
 
 ```bash
 python -m pip install -r requirements.txt
-python run_analysis.py --input-dir data/sample --output-dir outputs --as-of 2026-01-31
+python run_analysis.py --input-dir data --output-dir outputs --as-of 2026-01-31
 python -m pytest -q
 ```
 
