@@ -1,12 +1,33 @@
 # Project Budget & Delivery Performance Analytics
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MayerAnnamaria/python-business-analytics-project/blob/main/notebooks/00_colab_setup.ipynb)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+![pandas 2.x](https://img.shields.io/badge/pandas-2.x-150458)
 
 **Python · Google Colab · pandas · Excel · Data Cleaning · PMO / Business Analytics**
 
 A reusable, end-to-end portfolio project that transforms realistic **synthetic IT and operations project data** into decisions about budget control and project delivery. Designed for a PMO analyst, business analyst, data analyst, or IT project coordinator.
 
 > **Data disclosure:** All included Excel workbooks are simulated for demonstration; no real employer records or proven cost savings are represented. Reports are reproducible with a fixed reference date (`2026-01-31`).
+
+## Key findings (reporting date 31 January 2026)
+
+| Indicator | Result |
+|---|---|
+| Portfolio budget variance | +2.2% (2,155,500 actual against 2,108,900 approved; N = 24 projects) |
+| Projects over budget | 15 of 24 |
+| Departments over budget | 4 of 6 (largest: Customer Service, +7.8%) |
+| Principal sources of overspend | Labour and Software, 79% of the total overspend |
+| Completed projects delivered on time | 47% (7 of 15); average delay 6.8 days |
+| Open projects past their planned end date | 9 of 9 |
+| Follow-up actions raised | 46 (12 high priority) in the action register |
+
+![Budget variance by department](outputs/figures/budget_variance_by_department.png)
+![Overspend by cost category](outputs/figures/overspend_by_cost_category.png)
+![Delivery performance](outputs/figures/delivery_performance.png)
+
+> These figures describe synthetic data and identify where to investigate;
+> they do not establish the causes of any variance.
 
 ## Business questions
 
