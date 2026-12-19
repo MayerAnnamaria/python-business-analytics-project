@@ -180,4 +180,12 @@ Keep the same file names and required column names, or adjust `src/business_anal
 | openpyxl | >=3.1,<4.0 | Importing and exporting Excel files |
 | pytest | >=7,<10 | Automated testing and data validation |
 
+## About the author
 
+**Annamária Mayer**, IT Project Manager | Data Analyst | Python, SQL, AI Prompt Engineering
+
+This project is part of a portfolio demonstrating data analysis, project management
+and AI prompt engineering. It reflects how I approach analytical work: reproducible
+methods, transparent assumptions and recommendations that management can act on.
+
+[LinkedIn](https://www.linkedin.com/in/mayer-annamaria/) · [GitHub](https://github.com/MayerAnnamaria)
