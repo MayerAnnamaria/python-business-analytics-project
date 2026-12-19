@@ -1,0 +1,23 @@
+# Files Git should NOT upload to GitHub.
+# Keeps the repository clean: only source code, data and final reports are shared.
+
+# Python's automatically generated cache files
+__pycache__/
+*.py[cod]
+
+# Test and notebook working files
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local Python environments (each person creates their own)
+.venv/
+venv/
+
+# Temporary processed data created while running the analysis
+data/processed/
+
+# Operating system and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
