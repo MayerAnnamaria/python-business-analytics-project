@@ -10,8 +10,8 @@ from src.business_analytics.io import read_sources
 def sources():
     return {
         'projects':pd.DataFrame({'project_id':['P1','P2'],'project_name':['Alpha','Beta'],'department':['IT','Ops'],'project_manager':['A','B'],'status':['Completed','In Progress'],'start_date':['2025-01-01','2025-01-01'],'planned_end_date':['2025-05-01','2025-05-01'],'actual_end_date':['2025-05-04',None]}),
-        'budget_plan':pd.DataFrame({'project_id':['P1','P1','P2'],'cost_category':['Labor','Software','Labor'],'planned_budget':[100,100,100]}),
-        'actual_costs':pd.DataFrame({'transaction_id':['T1','T2','T3'],'project_id':['P1','P1','P2'],'cost_category':['Labor','Labor','Labor'],'transaction_date':['2025-03-01']*3,'actual_cost':[70,60,80]}),
+        'budget_plan':pd.DataFrame({'project_id':['P1','P1','P2'],'cost_category':['Labour','Software','Labour'],'planned_budget':[100,100,100]}),
+        'actual_costs':pd.DataFrame({'transaction_id':['T1','T2','T3'],'project_id':['P1','P1','P2'],'cost_category':['Labour','Labour','Labour'],'transaction_date':['2025-03-01']*3,'actual_cost':[70,60,80]}),
         'milestones':pd.DataFrame({'milestone_id':['M1','M2'],'project_id':['P1','P2'],'milestone_name':['Test','Test'],'planned_date':['2025-03-01','2025-03-01'],'actual_date':['2025-03-03',None],'status':['Completed','Open']})
     }
 
