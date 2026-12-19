@@ -31,6 +31,27 @@ A reusable, end-to-end portfolio project that transforms realistic **synthetic I
 > These figures describe synthetic data and identify where to investigate;
 > they do not establish the causes of any variance.
 
+## Steering committee summary
+
+| Dimension | Status | Evidence |
+|---|---|---|
+| Budget | Amber | Portfolio +2.2% over approved budget; 15 of 24 projects over budget |
+| Schedule | Red | 47% of completed projects on time; all 9 open projects past their planned end date |
+| Cost control | Amber | Labour and Software account for 79% of the total overspend |
+
+*Status thresholds (assumed for this analysis): Budget: Green within ±2%, Amber 2–5%, Red above 5%.
+Schedule: Green 80% or more on time, Amber 60–79%, Red below 60%.*
+
+**Decisions requested**
+1. **Recovery review** for the three longest-overdue open projects (PRJ-016, PRJ-017, PRJ-018;
+   215 to 275 days late): approve a revised plan or a closure decision for each.
+2. **Change-control check** on Labour and Software spend before further commitments are approved.
+3. **Pilot** weekly cost and milestone reviews for a subset of projects, measured against a
+   comparable pre-pilot period (see [Business case](docs/business_case.md)).
+
+**KPIs for the next review:** portfolio budget variance %, on-time delivery %, number of open
+overdue projects, and progress on the 12 high-priority actions in the action register.
+
 ## Business questions
 
 | Theme | Business question | Output |
