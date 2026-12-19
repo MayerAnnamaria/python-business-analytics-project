@@ -3,6 +3,7 @@
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MayerAnnamaria/python-business-analytics-project/blob/main/notebooks/00_colab_setup.ipynb)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 ![pandas 2.x](https://img.shields.io/badge/pandas-2.x-150458)
+[![tests](https://github.com/MayerAnnamaria/python-business-analytics-project/actions/workflows/tests.yml/badge.svg)](https://github.com/MayerAnnamaria/python-business-analytics-project/actions/workflows/tests.yml)
 
 **Python · Google Colab · pandas · Excel · Data Cleaning · PMO / Business Analytics**
 

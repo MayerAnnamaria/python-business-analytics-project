@@ -21,3 +21,4 @@ data/processed/
 Thumbs.db
 .vscode/
 .idea/
+ci-outputs/
