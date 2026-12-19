@@ -4,6 +4,7 @@
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 ![pandas 2.x](https://img.shields.io/badge/pandas-2.x-150458)
 [![tests](https://github.com/MayerAnnamaria/python-business-analytics-project/actions/workflows/tests.yml/badge.svg)](https://github.com/MayerAnnamaria/python-business-analytics-project/actions/workflows/tests.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 
 **Python · Google Colab · pandas · Excel · Data Cleaning · PMO / Business Analytics**
 
